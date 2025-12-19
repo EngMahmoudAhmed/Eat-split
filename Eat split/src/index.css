@@ -13,7 +13,7 @@
 
 html {
   font-size: 62.5%;
-  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
 body {
@@ -30,6 +30,13 @@ body {
   grid-template-columns: 1fr 1fr;
 }
 
+.sidebar {
+}
+
+label {
+  font-size: 1.6rem;
+}
+
 ul {
   list-style: none;
   display: flex;
@@ -44,15 +51,16 @@ ul li {
   text-align: center;
 }
 
-p{
+p {
   font-size: larger;
+  font-weight: bold;
 }
 
-.friend{
+.friend {
   width: 300px;
   display: flex;
   align-items: center;
-  justify-content: space-evenly;
+  justify-content: space-between;
 }
 
 img {
@@ -63,13 +71,13 @@ img {
   object-fit: cover;
 }
 
-.friend span{
+.friend span {
   text-align: left;
   padding: 5px;
 }
 
-span h3{
-  padding-bottom:5px ;
+span h3 {
+  padding-bottom: 5px;
 }
 
 button {
@@ -89,4 +97,45 @@ button {
 
 .green {
   color: green;
-} 
+}
+
+.add-friend-form {
+  width: 350px;
+  height: 170px;
+  background-color: var(--color-ligtest);
+  margin-bottom: 10px;
+}
+.add-friend-form input {
+  padding: 10px;
+  width: 160px;
+  font-size: 1.4rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-right: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.add-friend-form button,
+.add-friend-form input {
+  width: 160px;
+  margin-right: 5px;
+}
+
+.add-friend-form label {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.add-friend-form .form {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 15px 0;
+  justify-content: space-between;
+
+
+}

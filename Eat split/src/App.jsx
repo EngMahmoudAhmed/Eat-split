@@ -20,18 +20,20 @@ const initialFrends = [
     image: Tom,
     balance: 5,
   },
-  {
-    id: 4,
-    name: "Helena",
-    image: Tom,
-    balance: -7,
-  },
+  // {
+  //   id: 4,
+  //   name: "Helena",
+  //   image: Tom,
+  //   balance: -7,
+  // },
 ];
 function App() {
   return (
     <div className="app">
       <div className="sidebar">
         <FriendsList />
+        <AddFriendForm />
+        {/* <Button>Add friend</Button> */}
       </div>
     </div>
   );
@@ -61,15 +63,13 @@ function Friend({ friend }) {
 
             {friend.balance < 0 && (
               <p className="red">
-                you owe {friend.name}{" "}
-                {Math.abs(friend.balance)}$
+                you owe {friend.name} {Math.abs(friend.balance)}$
               </p>
             )}
 
             {friend.balance > 0 && (
-              <p className="green"> 
-                owes you {friend.name}{" "}
-                {Math.abs(friend.balance)}$
+              <p className="green">
+                owes you {friend.name} {Math.abs(friend.balance)}$
               </p>
             )}
 
@@ -80,9 +80,35 @@ function Friend({ friend }) {
               </p>
             )}
           </span>
-          <button className="button">select</button>
+          <Button>select</Button>
         </div>
       </li>
     </>
+  );
+}
+
+function Button({children}){
+  return(
+          <button className="button">{children}</button>
+
+  )
+}
+
+function AddFriendForm() {
+  return (
+    <form className="add-friend-form">
+      <div className="form">
+        <label htmlFor="">👩🏼‍🤝‍👩🏼 Friend Name</label>
+        <input type="text" />
+      </div>
+
+      <div className="form">
+        <label htmlFor="">🎴 Image URL</label>
+        <input type="text" />
+      </div>
+      <Button>Add Friend</Button>
+      
+
+    </form>
   );
 }
