@@ -33,8 +33,9 @@ function App() {
       <div className="sidebar">
         <FriendsList />
         <AddFriendForm />
-        {/* <Button>Add friend</Button> */}
+        <Button className="button">Add friend</Button>
       </div>
+      <FormSplitBill />
     </div>
   );
 }
@@ -87,11 +88,8 @@ function Friend({ friend }) {
   );
 }
 
-function Button({children}){
-  return(
-          <button className="button">{children}</button>
-
-  )
+function Button({ children }) {
+  return <button className="button">{children}</button>;
 }
 
 function AddFriendForm() {
@@ -106,9 +104,30 @@ function AddFriendForm() {
         <label htmlFor="">🎴 Image URL</label>
         <input type="text" />
       </div>
-      <Button>Add Friend</Button>
-      
+      <Button>Add</Button>
+    </form>
+  );
+}
 
+function FormSplitBill() {
+  return (
+    <form className="form-split-bill">
+      <h2>Split a bill with X</h2>
+      <div className="form">
+        <label>💰 Bill value</label>
+        <input type="text" />
+      </div>
+
+      <div className="form">
+        <label>🧍‍♂️ Your expense</label>
+        <input type="text" />
+      </div>
+      <div className="form">
+        <label>👩🏼‍🤝‍👩🏼 X's expense</label>
+        <input type="text" />
+      </div>
+
+      <Button>Add</Button>
     </form>
   );
 }
